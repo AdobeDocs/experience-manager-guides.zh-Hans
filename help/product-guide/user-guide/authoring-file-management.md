@@ -22,9 +22,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 43e3af5a6d753e6124acf1d56e99497f6b9c4cd9
+source-git-commit: 042d1c46026ea8994a2b639f64b1dc2bde344cd4
 workflow-type: tm+mt
-source-wordcount: '3598'
+source-wordcount: '3550'
 ht-degree: 0%
 ---
 # 管理文件和文件夹 {#id2116G0L08XA}
@@ -82,17 +82,16 @@ Assets UI中文件夹的复制粘贴操作在后台异步运行，允许您在�
 
   如果选择&#x200B;**Keep Both File\(s\)**&#x200B;选项，则会创建带有后缀\（如filename0.extension\）的新文件副本。 新的UUID也会分配给新复制的文件。
 
-  使用“覆盖现有文件”选项，如果选择从现有工作副本创建版本的选项，则也会从文档的工作副本创建新版本。
-
   >[!NOTE]
   >
-  > **为上载的文件创建新版本**&#x200B;功能必须由管理员启用。 如果启用了此功能，则会为上传的文件创建一个新版本。 如果取消选择该选项，则不会创建已上传文件的版本。 有关更多详细信息，请参阅安装和配置Adobe Experience Manager Guides as a Cloud Service中的&#x200B;*为上传的文件创建新版本*&#x200B;部分。
+  ><i>注意：将为上传的文件创建新版本。</i> 当管理员启用&#x200B;**为上载的文件创建新版本(create.ver.new.content)**&#x200B;功能时，将显示消息。 启用此功能后，将为上传的文件创建新版本。 有关详细信息，请查看版本管理文章中的[为上载的文件创建新版本](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file)部分。
+
 
   如果某个文件已由其他用户签出以进行编辑，并且您尝试上载和覆盖现有文件，则该文件将失败并显示错误。
 
   >[!NOTE]
   >
-  >管理员必须禁用&#x200B;**在上传时覆盖签出文件**&#x200B;功能。 如果启用了此功能，则可以覆盖签出的文件。 如果未启用该功能，则阻止覆盖已签出的文件。 有关更多详细信息，请参阅安装和配置Adobe Experience Manager Guides as a Cloud Service中的&#x200B;*在上传时覆盖签出的文件*&#x200B;部分。
+  >管理员必须禁用&#x200B;**在上传时覆盖签出的文件**&#x200B;功能。 如果启用了此功能，则可以覆盖签出的文件。 如果未启用该功能，则阻止覆盖已签出的文件。 有关更多详细信息，请参阅版本管理文章中的[在上传时覆盖签出文件](../install-conf-guide/version-management.md#overwrite-checked-out-file-on-upload)部分。
 
 
 - *在不同位置拖放文件*：已创建文件的新副本，并在新位置为其分配了新的UUID。 此处，文件名与原始文件名相同。
@@ -106,7 +105,7 @@ Assets UI中文件夹的复制粘贴操作在后台异步运行，允许您在�
 
 当文件被覆盖时，文件名或其UUID不会发生更改。
 
-**为上载的文件创建新版本**&#x200B;功能必须由管理员启用。 如果启用了此功能，则会为上传的文件创建一个新版本。 如果取消选择该选项，则不会创建已上传文件的版本。 有关更多详细信息，请参阅安装和配置Adobe Experience Manager Guides as a Cloud Service中的&#x200B;*为上传的文件创建新版本*&#x200B;部分。
+><i>注意：将为上传的文件创建新版本。</i> 当管理员启用&#x200B;**为上载的文件创建新版本(create.ver.new.content)**&#x200B;功能时，将显示消息。 启用此功能后，将为上传的文件创建新版本。 有关详细信息，请查看版本管理文章中的[为上载的文件创建新版本](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file)部分。
 
 
 *在不同的位置拖放文件*：为您提供了&#x200B;**覆盖现有文件\(s\)**&#x200B;和&#x200B;**将文件移动到新位置\(s\)的选项**。
@@ -117,7 +116,7 @@ Assets UI中文件夹的复制粘贴操作在后台异步运行，允许您在�
 
 如果选择&#x200B;**将文件移动到新位置**&#x200B;选项，则现有文件将被移动到当前位置，然后上载的文件将覆盖现有文件。 将文件移动到新位置不会中断来自或指向文件的任何现有引用。
 
-替换或移动文件时，如果选择从现有副本创建版本的选项，则文档的工作副本中会创建一个新版本；新文件将在现有位置被替换或移动到新位置。
+><i>注意：将为上传的文件创建新版本。</i> 当管理员启用&#x200B;**为上载的文件创建新版本(create.ver.new.content)**&#x200B;功能时，将显示消息。 启用此功能后，将为上传的文件创建新版本。 有关详细信息，请查看版本管理文章中的[为上载的文件创建新版本](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file)部分。
 
 ## 批量移动文件 {#move-files-bulk}
 
@@ -146,9 +145,9 @@ Experience Manager Guides附带了批量移动工具，可帮助管理员将包�
 
 要批量移动文件，请执行以下步骤：
 
-1. 选择顶部的Adobe Experience Manager徽标，然后选择&#x200B;**工具**。
-1. 从工具列表中选择&#x200B;**指南**。
-1. 选择&#x200B;**批量移动工具**&#x200B;拼贴。
+1. Select顶部的Adobe Experience Manager徽标，然后选择&#x200B;**工具**。
+1. 工具列表中的Select **指南**。
+1. Select **批量移动工具**&#x200B;拼贴。
 1. 此时会根据您的设置显示“批量移动工具”页面。 在&#x200B;**批量移动工具**&#x200B;页面上提供以下详细信息：
 
    <details>
@@ -168,7 +167,7 @@ Experience Manager Guides附带了批量移动工具，可帮助管理员将包�
 
    - **Source path\(s\)**：指定要移动的文件夹的位置。
 
-     - 选择&#x200B;**浏览文件夹**  <img src="images/browse-folder-icon.svg" width="25">打开&#x200B;**选择路径**&#x200B;对话框。 选择要移动的文件夹，然后选择&#x200B;**选择**&#x200B;以完成该过程。 您可以选择位于路径浏览器中不同位置的多个文件夹。 所选文件夹的路径将保留，允许您在重新打开对话框时轻松查看或修改它们。
+     - Select **浏览文件夹**  <img src="images/browse-folder-icon.svg" width="25">以打开&#x200B;**Select路径**&#x200B;对话框。 Select要移动的文件夹，然后选择&#x200B;**Select**&#x200B;以完成该过程。 您可以选择位于路径浏览器中不同位置的多个文件夹。 所选文件夹的路径将保留，允许您在重新打开对话框时轻松查看或修改它们。
 
      - 您还可以键入或复制并粘贴源位置。 按Enter将文件夹添加到列表。
 
@@ -178,13 +177,13 @@ Experience Manager Guides附带了批量移动工具，可帮助管理员将包�
 
    - **目标路径**：指定要移动源文件夹的位置。
 
-     - 选择&#x200B;**浏览文件夹** <img src="images/browse-folder-icon.svg" width="25">打开浏览文件对话框。 选择要移动源文件夹的位置。 并选择“选择”以完成该流程。
+     - Select **浏览文件夹** <img src="images/browse-folder-icon.svg" width="25">打开浏览文件对话框。 要将源文件夹移动到的位置Select。 并选择Select以完成该过程。
      - 您还可以键入或复制并粘贴目标路径。
 
      所选文件夹与其路径一起显示在文本框中。
 
 
-   - 选择&#x200B;**批量移动**。
+   - Select **批量移动**。
 
      系统开始将文件从源位置移动到目标位置。 移动过程完成后，页面右侧会显示移动过程的摘要。
 
@@ -217,7 +216,7 @@ Experience Manager Guides附带了批量移动工具，可帮助管理员将包�
 
    - **Source path\(s\)**：指定要移动的文件夹的位置。
 
-     - 选择&#x200B;**浏览文件夹**  <img src="images/browse-folder-icon.svg" width="25">打开&#x200B;**选择路径**&#x200B;对话框。 选择要移动的文件夹，然后选择&#x200B;**选择**&#x200B;以完成该过程。 您可以选择位于路径浏览器中不同位置的多个文件夹。 所选文件夹的路径将保留，允许您在重新打开对话框时轻松查看或修改它们。
+     - Select **浏览文件夹**  <img src="images/browse-folder-icon.svg" width="25">以打开&#x200B;**Select路径**&#x200B;对话框。 Select要移动的文件夹，然后选择&#x200B;**Select**&#x200B;以完成该过程。 您可以选择位于路径浏览器中不同位置的多个文件夹。 所选文件夹的路径将保留，允许您在重新打开对话框时轻松查看或修改它们。
 
      - 您还可以键入或复制并粘贴源位置。 按Enter将文件夹添加到列表。
 
@@ -227,12 +226,12 @@ Experience Manager Guides附带了批量移动工具，可帮助管理员将包�
 
    - **目标路径**：指定要移动源文件夹的位置。
 
-     - 选择&#x200B;**浏览文件夹** <img src="images/browse-folder-icon.svg" width="25">打开浏览文件对话框。 选择要移动源文件夹的位置。 并选择“选择”以完成该流程。
+     - Select **浏览文件夹** <img src="images/browse-folder-icon.svg" width="25">打开浏览文件对话框。 要将源文件夹移动到的位置Select。 并选择Select以完成该过程。
      - 您还可以键入或复制并粘贴目标路径。
 
        所选文件夹与其路径一起显示在文本框中。
 
-   - 选择&#x200B;**批量移动**。
+   - Select **批量移动**。
 
      系统开始将文件从源位置移动到目标位置。 移动过程完成后，页面右侧会显示移动过程的摘要。
      ![](images/bulk-move-summary-non-uuid.png){width="650" align="center"}
@@ -264,7 +263,7 @@ Experience Manager Guides附带了批量移动工具，可帮助管理员将包�
 
    ![](images/dita-element-search.png){width="450" align="center"}
 
-1. *\（可选\）*&#x200B;在&#x200B;**选择搜索目录**&#x200B;字段中，浏览要搜索的位置。
+1. *\（可选\）*&#x200B;在&#x200B;**Select搜索目录**&#x200B;字段中，浏览要搜索的位置。
 
 1. 在&#x200B;**DITA元素**&#x200B;筛选器中，提供&#x200B;**元素名称**、**属性**&#x200B;以及要搜索的值。 例如，要搜索具有`author`元素（属于`@type`创建者）的文档，您需要提供如下屏幕快照中所示的信息：
 
@@ -287,7 +286,7 @@ Experience Manager Guides附带了批量移动工具，可帮助管理员将包�
 
 1. 打开Assets UI。
 
-1. 在左边栏中选择&#x200B;**筛选器**。
+1. 左边栏中的Select **筛选器**。
 1. 在搜索栏中输入搜索关键词。
 1. 从左边栏应用所需的过滤器。
 
@@ -353,7 +352,7 @@ Adobe Experience Manager Guides允许您预览非DITA文件、查看其版本历
 
    ![](images/version-management-non-dita-files-editor.png){width="650" align="center"}
 
-3. 从工具栏中选择&#x200B;**菜单**&#x200B;下拉菜单，然后选择以下选项之一：
+3. 从工具栏中Select **菜单**&#x200B;下拉菜单，然后选择以下选项之一：
 
    - **版本历史记录**：打开“版本历史记录”对话框，您可以在其中查看文件的可用版本及其关联的标签和注释。 您可以比较版本并还原到早期版本。
 
@@ -368,7 +367,7 @@ Adobe Experience Manager Guides允许您预览非DITA文件、查看其版本历
 执行以下步骤以查看非DITA文件的版本历史记录：
 
 1. 在&#x200B;**Assets UI**&#x200B;中访问文件。
-1. 选择要查看其版本历史记录的文件。
+1. Select要查看其版本历史记录的文件。
 1. 在左边栏中，选择&#x200B;**版本历史记录**&#x200B;并选择版本。
 1. 您还可以在“版本历史记录”下查看不同版本的缩略图。
 
