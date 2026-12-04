@@ -2,9 +2,9 @@
 user-guide-title: Experience Manager Guides
 user-guide-description: 阅读有关 Adobe Experience Manager Guides 的产品文档。
 breadcrumb-title: AEM Guides 文档
-source-git-commit: f3225fd7090ddfdcba5ec80908d9e300520ae995
+source-git-commit: ab106760f98eb0bb6f7bbabd2bf18506ecbff0a5
 workflow-type: tm+mt
-source-wordcount: '2710'
+source-wordcount: '2716'
 ht-degree: 10%
 ---
 
@@ -650,6 +650,7 @@ ht-degree: 10%
     - [AEM Guides中的发布](./knowledge-base/expert-sessions/publishing-in-aem-guides-aug25.md)
     - [AEM Guides中的内容审查](./knowledge-base/expert-sessions/review-in-aem-guides-jan2026.md)
     - [AEM GUIDES - MCP](./knowledge-base/expert-sessions/guides-mcp-oct2026.md)
+    - [AEM Guides - Rest和Java API](./knowledge-base/expert-sessions/guides-apis-nov2026.md)
   - 文章 {#kb-articles}
     - [概述](./knowledge-base/kb-articles/introduction.md)
     - 创作 {#authoring}
