@@ -3,11 +3,10 @@ title: AEM GUIDES - API
 description: 了解如何将内容supply chain与AEM Guides REST API和Java SDK连接以自动进行内容摄取、翻译、发布和资产后处理
 feature: Developer Tools, APIs
 role: Developer, Admin, Leader
-source-git-commit: 8c50bc1d9bac7fa3ce07a3313458110fb5330727
+source-git-commit: 53b06c0648bb8196d8c58605780006868f7d403f
 workflow-type: tm+mt
 source-wordcount: '411'
 ht-degree: 0%
-
 ---
 
 # 将内容supply chain与AEM Guides API连接
@@ -43,10 +42,10 @@ ht-degree: 0%
 ## 相关资源
 
 - **[下载会话演示中使用的Postman收藏集](./assets/aem-guides-api-demo-postman.zip)**。 它涵盖内容摄取、翻译、发布和资产后处理，并包括示例DITA内容、Postman环境以及包含设置步骤的自述文件。
-- Experience League上的&#x200B;**AEM Guides API文档** - [&#128279;](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-guides/using/api-reference/introduction)
+- Experience League上的&#x200B;**AEM Guides API文档** - [](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/api-reference/introduction)
 - [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/overview)和[Javadoc引用](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html)上的&#x200B;**适用于AEM Guides的Java SDK（内部部署）** - `com.adobe.aem:aem-guides-sdk-api`
 - [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-dox-sdk-api/overview)和[Javadoc引用](https://javadoc.io/doc/com.adobe.aem/aem-dox-sdk-api/latest/index.html)上的&#x200B;**适用于AEM Guides as a Cloud Service的Java SDK** - `com.adobe.aem:aem-dox-sdk-api`
-- **社区论坛** — 对于Experience League上特定于会话的社区交互，请访问[AEM Guides论坛](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions?profile.language=zh-Hans)。
+- **社区论坛** — 对于Experience League上特定于会话的社区交互，请访问[AEM Guides论坛](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions)。
 
 ## 联系我们
 
