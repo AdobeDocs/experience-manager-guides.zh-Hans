@@ -2,7 +2,7 @@
 user-guide-title: Experience Manager Guides
 user-guide-description: 阅读有关 Adobe Experience Manager Guides 的产品文档。
 breadcrumb-title: AEM Guides 文档
-source-git-commit: ab106760f98eb0bb6f7bbabd2bf18506ecbff0a5
+source-git-commit: 083e48222bff829960500765eb5a9cd6dfdd1bda
 workflow-type: tm+mt
 source-wordcount: '2716'
 ht-degree: 10%
@@ -729,3 +729,4 @@ ht-degree: 10%
       - [使用键](./knowledge-base/kb-articles/content-architecture/working-with-keys.md)
       - [在从AEM Guides生成的AEM Sites页面中启用上下文内容变量(CCVAR)](./knowledge-base/kb-articles/publishing/enabling-contextual-content-variables-in-aem-sites-via-aemguides.md)
   - {hide-from-toc}[使用氧气连接器](./oxygen-connector/use-aem-connector.md)
+
