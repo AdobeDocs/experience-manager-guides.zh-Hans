@@ -19,7 +19,7 @@ ht-degree: 0%
 
 ## 会话录制
 
->[!VIDEO](https://video.tv.adobe.com/v/3509172/java-api-guides-api-rest-api)
+>[!VIDEO](https://video.tv.adobe.com/v/3509180?captions=chi_hans)
 
 ## 高亮
 
