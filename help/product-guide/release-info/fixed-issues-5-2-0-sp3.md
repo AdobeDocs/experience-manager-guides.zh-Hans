@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: a3144f0078b2073289043befacc5e2358b9c0e02
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '816'
+source-wordcount: '892'
 ht-degree: 0%
 ---
 # 修复了5.2.0 Service Pack 3版本（2026年11月）中的问题
@@ -69,6 +69,11 @@ ht-degree: 0%
 - 移动API、重命名API和Assets UI可防止将具有基于GUID的文件名的DITA资源重命名为人类可读的文件名。 Assets现在可以重命名为人类可读的文件名，但是仍然不允许将基于GUID的文件名重命名为另一个基于GUID的文件名。 （GUIDES-43006和GUIDES-59684）
 - 从非UUID设置迁移到UUID设置的非DITA资产（例如图像）恢复或分支到其他版本时，其UUID会发生更改。 不再解析对资产的现有引用，并且图像在引用资产的主题中显示为断开。 （指南 — 58414）
 - 安装Experience Manager Guides Service Pack将从AEM **工具**&#x200B;部分中删除以前安装的外部工具，如ACS Commons。 （指南 — 60365）
+
+## 氧气连接器
+
+- 使用UUID AEM Guides连接器在Ourney XML Author中打开大型DITA映射时，Ourney会变得无响应，并且签出映射所花费的时间比预期要长。 （指南 — 13646）
+- 在创作氧气XML创作中通过UUID AEM Guides连接器打开的文件时，属性选择器仅显示全局文件夹配置文件中的属性值。 在应用于文件文件夹的文件夹级配置文件中定义的值不会显示。 （指南 — 62204）
 
 ## 已知问题
 

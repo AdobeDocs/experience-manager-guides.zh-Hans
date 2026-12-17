@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: 429d2abf0aad8722ac30c08c9c9d134be0759ff4
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '1181'
+source-wordcount: '1257'
 ht-degree: 0%
 ---
 # 修复了5.2.0 Service Pack 1版本（2026年9月）中的问题
@@ -70,6 +70,11 @@ ht-degree: 0%
 - 在主题或映射中使用`scope="external"`引用DAM内容会导致资源的相对路径被替换为GUID。 （指南 — 35605）
 - 对于在UUID迁移之前创建的内容，下载具有&#x200B;**保留文件层次结构**&#x200B;和&#x200B;**使用实际文件名**&#x200B;选项的映射将错误地将具有`scope="external"`文件名的`topicref`、`xref`和`conref`元素的`href`值转换为基于GUID的文件名，而不是保留原始的相对文件路径。 结果，外部参照被破坏。 （指南 — 46526）
 - 通过Assets UI上传资源时，不会显示上传状态。 （指南–7207）
+
+## 氧气连接器
+
+- 使用UUID AEM Guides连接器在Ourney XML Author中打开大型DITA映射时，Ourney会变得无响应，并且签出映射所花费的时间比预期要长。 （指南 — 13646）
+- 在创作氧气XML创作中通过UUID AEM Guides连接器打开的文件时，属性选择器仅显示全局文件夹配置文件中的属性值。 在应用于文件文件夹的文件夹级配置文件中定义的值不会显示。 （指南 — 62204）
 
 ## 已知问题
 
