@@ -9,10 +9,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 7b1cfa6d7136e6a0802eaaab243218ff25b43fdc
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '927'
-ht-degree: 3%
+source-wordcount: '940'
+ht-degree: 4%
 ---
 # 5.2.0 Service Pack 1版本（2026年9月）的升级说明
 
@@ -42,7 +42,7 @@ ht-degree: 3%
 |---|---|---|----|
 | 5.2.0 Service Pack 1 (UUID) | 5.2.2 | [AEM Guides SDK API 5.2.2](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/5.2.2/) | [Javadoc 5.2.2](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html) |
 
-有关更多详细信息，请查看[从Maven Central存储库](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-guides/using/api-reference/introduction)配置并使用API JAR。
+有关更多详细信息，请查看[从Maven Central存储库](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/api-reference/introduction)配置并使用API JAR。
 
 
 ### FrameMaker和FrameMaker Publishing Server
@@ -55,6 +55,7 @@ ht-degree: 3%
 
 | 发行版本 | 氧气连接器窗口 | 氧气连接器Mac | 在氧气窗口中编辑 | 在氧气Mac中编辑 |
 | --- | --- | --- |--- |--- |
+| 5.2.0 Service Pack 1 (UUID) | 3.9-uuid.2 | 3.9-uuid.2 | 2.3 | 2.3 |
 | 5.2.0 Service Pack 1 (UUID) | 3.8-uuid.1 | 3.8-uuid.1 | 2.3 | 2.3 |
 
 ### 知识库模板版本
@@ -87,7 +88,7 @@ ht-degree: 3%
 >
 > - **对于AEM 6.5 LTS**：只有Experience Manager Guides 6.5 LTS Service Pack 2支持AEM 5.2.0 Service Pack 1。
 > - **对于AEM 6.5**：仅Experience Manager Guides 6.5 Service Pack 24、23和22支持AEM 5.2.0 Service Pack 1。
-> - 如果您当前使用AEM 6.5，并计划迁移到AEM 6.5 LTS，请确保先完成AEM升级，然后再继续进行Experience Manager Guides 5.2.0升级。 有关详细信息，请查看[升级到Adobe Experience Manager (AEM) 6.5 LTS](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65-lts/content/implementing/deploying/upgrading/upgrade)。
+> - 如果您当前使用AEM 6.5，并计划迁移到AEM 6.5 LTS，请确保先完成AEM升级，然后再继续进行Experience Manager Guides 5.2.0升级。 有关详细信息，请查看[升级到Adobe Experience Manager (AEM) 6.5 LTS](https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/implementing/deploying/upgrading/upgrade)。
 > - 如果您当前使用AEM 6.5，并计划迁移到AEM 6.5 Service Pack 24或更高版本，请确保先完成AEM升级。 完成后，重新安装Experience Manager Guides 5.2.0。 安装Experience Manager Guides 5.2.1之前。
 
 在继续升级到版本5.2.0 Service Pack 1的Experience Manager Guides之前，必须考虑以下几点：
